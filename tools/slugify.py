@@ -8,6 +8,5 @@ def slugify(text: str) -> str:
 def shout(text: str) -> str:
     return text.upper() + "!"
 
-
-def slugify2(text: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+def sum_numbers(a: int, b: int) -> int:
+    return a + b
